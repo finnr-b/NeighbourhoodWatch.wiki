@@ -1,0 +1,1 @@
+Welcome to the Neighbourhood Watch wiki! In this wiki, I will discuss my conception of the game, as well as the research I've conducted into similar games. This wiki will also contain flowcharts and code taken from my game.
