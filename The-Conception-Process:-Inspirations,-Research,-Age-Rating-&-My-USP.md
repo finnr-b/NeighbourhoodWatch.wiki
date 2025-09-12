@@ -1,0 +1,1 @@
+Age rating for this game is PEGI 12
