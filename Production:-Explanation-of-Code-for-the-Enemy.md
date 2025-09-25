@@ -1,0 +1,125 @@
+# Health Bar:
+    using System.Collections;
+    using System.Collections.Generic;
+    using UnityEngine;
+
+    public class RandomSpawner : MonoBehaviour
+    {
+    public Transform[] spawnPoints;
+    public GameObject enemyPrefab;
+
+    public float spawnInterval = 30f;
+
+    // Start is called before the first frame update
+    void Start()
+    {
+        StartCoroutine(SpawnEnemies());
+    }
+
+    IEnumerator SpawnEnemies()
+    {
+        while (true)
+        {
+            int randomSpawnPoint = Random.Range(0, spawnPoints.Length);
+
+            Instantiate(enemyPrefab, spawnPoints[randomSpawnPoint].position, transform.rotation);
+
+            yield return new WaitForSeconds(spawnInterval);
+        }
+     }
+
+    // Update is called once per frame
+    void Update()
+    {
+
+    }
+
+    }
+
+# Enemies:
+
+## Basic Enemy:
+
+### Enemy Walk:
+
+    using System.Collections;
+    using System.Collections.Generic;
+    using UnityEngine;
+
+    public class EnemyWalk : MonoBehaviour
+    {
+    public Vector3 startingPoint;
+    public Vector3 targetPoint;
+    public float speed = 1.5f;
+    public float damageAmount = 10f;
+
+    // Start is called before the first frame update
+    void Start()
+    {
+
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        transform.position = Vector3.MoveTowards(transform.position, targetPoint, speed * Time.deltaTime);
+    }
+
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.gameObject.TryGetComponent(out HouseHealth houseComponent))
+        {
+            Destroy(gameObject);
+        }
+    }
+    }
+
+### Basic Enemy Health:
+
+    using System.Collections;
+    using System.Collections.Generic;
+    using UnityEngine;
+
+    public class EnemyHealth : MonoBehaviour
+    {
+    public float health = 100f;
+    public float maxHealth = 100f;
+
+    // Start is called before the first frame update
+    void Start()
+    {
+        health = maxHealth;
+    }
+
+    // Update is called once per frame
+    private void Update()
+    {
+
+    }
+
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.gameObject.name.Contains("Bullet"))
+        {
+            Bullet bulletScript = other.GetComponent<Bullet>();
+            float damageAmount = 100f;
+
+            if (bulletScript != null)
+            {
+                damageAmount = bulletScript.damageAmount;
+            }
+
+            TakeDamage(damageAmount);
+        }
+    }
+
+    public void TakeDamage(float damageAmount)
+    {
+        health -= damageAmount;
+
+        if (health <= 0)
+        {
+            Destroy(gameObject, .1f);
+        }
+    }
+    }
