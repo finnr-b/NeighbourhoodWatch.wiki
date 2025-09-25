@@ -30,7 +30,7 @@
         transform.rotation = camera.transform.rotation;
         transform.position = target.position + offset;
     }
-}
+    }
 
 # Enemies:
 
@@ -256,8 +256,8 @@
     using UnityEngine;
 
     public class BruteSpawner : MonoBehaviour
-   {
-    public Transform spawnPoint;
+    {
+     public Transform spawnPoint;
     public GameObject brutePrefab;
 
     public float spawnInterval = 10f;
