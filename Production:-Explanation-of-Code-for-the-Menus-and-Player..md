@@ -1,6 +1,7 @@
 # The Player and The Gun:
 
 ## Player Script:
+This script allows the player to move up, down, left and right as well as fire their gun by clicking the left mouse button. I had used a simplified version of this script on Eclipsed Realms and Moving-In, but built upon it further with the implementation of a gun.
 
     using System.Collections;
     using System.Collections.Generic;
@@ -48,7 +49,34 @@
     }
     }
 
-## Gun Script
+## Camera Follow:
+This script lets the camera track the player's movements and follow them to ensure the player does not go off-screen.
+
+    using System.Collections;
+    using System.Collections.Generic;
+    using UnityEngine;
+
+    public class CameraFollow : MonoBehaviour
+    {
+
+    public GameObject objectToFollow;
+
+    public float speed = 2.0f;
+
+    void Update()
+    {
+        float interpolation = speed * Time.deltaTime;
+
+        Vector3 position = this.transform.position;
+        position.y = Mathf.Lerp(this.transform.position.y, objectToFollow.transform.position.y, interpolation);
+        position.x = Mathf.Lerp(this.transform.position.x, objectToFollow.transform.position.x, interpolation);
+
+        this.transform.position = position;
+    }
+    }
+
+## Gun Script:
+This script allows for the gun to fire a bullet at a specific speed.
 
     using System.Collections;
     using System.Collections.Generic;
@@ -80,6 +108,7 @@
     }
 
 ## Bullet Script:
+This script verifies how much damage it deals to enemies, how quickly it moves and also to make sure it despawns after a certain period of time if it hits nothing.
 
     using System.Collections;
     using System.Collections.Generic;
@@ -123,6 +152,7 @@
 # The Menus:
 
 ## Main Menu:
+With this script, the player can do two things. The player can start and quit the game at any time. The player will see the main menu as soon as the game application opens.
 
     using System.Collections;
     using System.Collections.Generic;
@@ -157,95 +187,108 @@
 
 ## Pause Menu:
 
-    using System.Collections;
-    using System.Collections.Generic;
-    using UnityEngine;
-    using UnityEngine.SceneManagement;
+The pause menu I have created can be activated by pressing Esc on the keyboard. In the menu, the player can:
 
-    public class PauseMenu : MonoBehaviour
-    {
-	public GameObject pauseMenu;
-	public static bool isPaused;
+* Restart the level
 
-	// Start is called before the first frame update
-	void Start()
-	{
-		pauseMenu.SetActive(false);
-	}
+* Go back to the Main Menu
 
-	// Update is called once per frame
-	void Update()
-	{
-		if (Input.GetKeyDown(KeyCode.Escape))
-		{
-			if (isPaused)
-			{
-				ResumeGame();
+* Quit the game
+
+      using System.Collections;
+      using System.Collections.Generic;
+      using UnityEngine;
+      using UnityEngine.SceneManagement;
+
+      public class PauseMenu : MonoBehaviour
+      {
+	  public GameObject pauseMenu;
+	  public static bool isPaused;
+
+	  // Start is called before the first frame update
+	  void Start()
+	  {
+		  pauseMenu.SetActive(false);
+	  }
+
+	  // Update is called once per frame
+	  void Update()
+	  {
+		  if (Input.GetKeyDown(KeyCode.Escape))
+		  {
+			  if (isPaused)
+			  {
+				  ResumeGame();
 			}
 			else
 			{
 				PauseGame();
 			}
-		}
-	}
+	   }
+	  }
 
-	// Hold on a minute.
-	public void PauseGame()
-	{
-		pauseMenu.SetActive(true);
-		Time.timeScale = 0f;
-		isPaused = true;
-	}
+	  // Hold on a minute.
+	  public void PauseGame()
+	  {
+		  pauseMenu.SetActive(true);
+		  Time.timeScale = 0f;
+		  isPaused = true;
+	  }
 
-	// Ok, back to it.
-	public void ResumeGame()
-	{
-		pauseMenu.SetActive(false);
-		Time.timeScale = 1f;
-		isPaused = false;
-	}
+	  // Ok, back to it.
+	  public void ResumeGame()
+	  {
+		  pauseMenu.SetActive(false);
+		  Time.timeScale = 1f;
+		  isPaused = false;
+	  }
 
-	// Ragequit
-	public void GoToMainMenu()
-	{
-		Time.timeScale = 1f;
-		SceneManager.LoadScene("MainMenu");
-	}
+	  // Ragequit
+	  public void GoToMainMenu()
+	  {
+		  Time.timeScale = 1f;
+		  SceneManager.LoadScene("MainMenu");
+	  }
 
-	// Ragequit 2
-	public void QuitGame()
-	{
-		Application.Quit();
-		Debug.Log("The application has quit.");
-	}
-    }
+	  // Ragequit 2
+	  public void QuitGame()
+	  {
+		  Application.Quit();
+		  Debug.Log("The application has quit.");
+	  }
+      }
 
 ## Game Over Screen:
 
-    using System.Collections;
-    using System.Collections.Generic;
-    using UnityEngine;
-    using UnityEngine.SceneManagement;
+The Game Over Screen appears when the house reaches zero health. The screen presents the player with three options: 
+* Restarting the game 
+* Returning to the main menu
+* Quitting the game application.
 
-    public class EndScreen : MonoBehaviour
-    {
-    // Try again!
-    public void RestartGame()
-    {
-        SceneManager.LoadScene("MainGame");
-    }
+      using System.Collections;
+      using System.Collections.Generic;
+      using UnityEngine;
+      using UnityEngine.SceneManagement;
 
-    // Back to Menu
-    public void GoToMainMenu()
-    {
-        Time.timeScale = 1f;
-        SceneManager.LoadScene("MainMenu");
-    }
+      public class EndScreen : MonoBehaviour
+      {
+      // Try again!
+      public void RestartGame()
+      {
+          SceneManager.LoadScene("MainGame");
+      }
 
-    // Time to play something else.
-    public void QuitGame()
-    {
-        Application.Quit();
-        Debug.Log("The application has quit.");
-    }
-    }
+      // Back to Menu
+      public void GoToMainMenu()
+      {
+          Time.timeScale = 1f;
+          SceneManager.LoadScene("MainMenu");
+      }
+
+      // Time to play something else.
+      public void QuitGame()
+      {
+          Application.Quit();
+          Debug.Log("The application has quit.");
+      }
+      }
