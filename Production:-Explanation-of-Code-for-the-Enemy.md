@@ -172,7 +172,7 @@ This script uses random empty game objects placed around the map as spawn points
 
 The Brute is a much tougher enemy variant than the basic enemy. It deals more damage to the house and has much more health than the basic enemy, although it walks much more slowly. 
 
-## Brute Walk:
+###  Brute Walk:
 This script is identical to the Enemy Walk script, but has been slightly modified to accommodate the Brute enemy type, with the movement speed and damage amount being altered.
 
     using System.Collections;
@@ -207,7 +207,7 @@ This script is identical to the Enemy Walk script, but has been slightly modifie
     }
     }
 
-## Brute Health:
+###  Brute Health:
 
 This script is identical to the Enemy Health script, with key differences being the health increase and references to the Health Bar script.
 
@@ -264,7 +264,7 @@ This script is identical to the Enemy Health script, with key differences being 
     }
     }
 
-## Brute Spawn:
+###  Brute Spawn:
 This script is nearly the exact same as the Enemy Spawn script. The array mentioned before has been removed, since the Brute doesn't spawn in as frequently as the Basic Enemy. The brute spawns inv every 60 seconds compared to the Basic Enemy spawning in every 3 seconds.
 
     using System.Collections;
