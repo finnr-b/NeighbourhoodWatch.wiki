@@ -14,7 +14,7 @@ My main inspiration for the gameplay loop is _Junkenstein's Revenge_. Released o
 
 In this game mode, you and three other players are tasked with defending a castle against waves of enemies and bosses. There are different enemy types in this game mode, with the most basic enemy approaching the door, and when close enough, exploding and dealing damage to the gate of the castle. The game ends when the players successfully defend the castle for over 7 minutes and defeat all bosses, or when the castle's gate is fully destroyed or when all players are killed.
 
-<img width="1440" height="650" alt="image" src="https://github.com/user-attachments/assets/1df1b699-4eeb-4561-ab97-e5eaeb7a7077" />
+<img width="720" height="325" alt="image" src="https://github.com/user-attachments/assets/1df1b699-4eeb-4561-ab97-e5eaeb7a7077" />
 
 Although Junkenstein's Revenge is a 3D FPS, I found the enemy types and overall concept to be very intriguing and something I would want to emulate in my game. The two enemy types I was most curious about were the Zomnics and Zombardiers. The Zomnics are the basic enemy type I mentioned above, who ignore the player, approach the door and explode on impact. The Zombardiers are quite different, however, as they do not approach the door; instead, they shoot projectiles at the players from a distance, which can indirectly cause damage to the gate. The Zombardiers also have much more health than the Zomnics. I found this enemy type to be very interesting, and while it's not something I'd like to copy directly, the Zombardier's health size is handy to know if I would like to include a brute-type enemy in my game.
 
