@@ -3,7 +3,6 @@ _Neighbourhood Watch_ is a thrilling top-down twin stick endless wave-based acti
 
 I plan to include a fully functional endless game loop, where enemies continue to spawn at set intervals for the player to kill and will not stop until their objective is met, which is destroying the house. I plan to include different enemy types that have different strengths and weaknesses. I also plan to include randomised spawn points around the map for the enemies so that the game does not become too predictable for the player. 
 
-
 # Inspirations:
 I have researched some games in the industry to gain an understanding of what is already available and to draw inspiration for my project. While they may not share the same genres or art styles as what I'm going for, I still think these games are very helpful nonetheless. I found five games which I thought were interesting and inspiring for me and my game concept. These games are _Junkenstein's Revenge_ (Blizzard, 2016), _Hotline Miami_ (Dennaton Games, 2012), _Metal Gear_ & _Metal Gear 2: Solid Snake_ (Konami, 1987 & 1990), and _Stardew Valley_ (ConcernedApe, 2016).
 
