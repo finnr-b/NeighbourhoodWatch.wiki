@@ -1,3 +1,30 @@
+# Introduction:
+_Neighbourhood Watch_ is a thrilling top-down twin stick endless wave-based action survival game, set in a calm and peaceful neighbourhood. In the game, you play as a character fighting against hordes of enemies who won't stop for anything to destroy your home.
+
+I plan to include a fully functional endless game loop, where enemies continue to spawn at set intervals for the player to kill and will not stop until their objective is met, which is destroying the house. I plan to include different enemy types that have different strengths and weaknesses. I also plan to include randomised spawn points around the map for the enemies so that the game does not become too predictable for the player. 
+
+
+# Inspirations:
+I have researched some games in the industry to gain an understanding of what is already available and to draw inspiration for my project. While they may not share the same genres or art styles as what I'm going for, I still think these games are very helpful nonetheless. I found five games which I thought were interesting and inspiring for me and my game concept. These games are _Junkenstein's Revenge_ (Blizzard, 2016), _Hotline Miami_ (Dennaton Games, 2012), _Metal Gear_ / _Metal Gear 2: Solid Snake_ (Konami, 1987 & 1990) & _Stardew Valley_ (ConcernedApe, 2016).
+
+For the games I’ve mentioned above, I've gone in-depth into their gameplay, art styles, and reasons why I like and dislike their design choices.
+
+## The Gameplay:
+My main inspiration for the gameplay loop is _Junkenstein's Revenge_. Released on Halloween 2016, this is a wave-based game mode present in the PVP FPS _Overwatch_ made by an American game studio called Blizzard Entertainment. _Junkenstein's Revenge_ was introduced as a seasonal game mode and has returned every year since then on PlayStation, Xbox and PC. 
+
+In this game mode, you and three other players are tasked with defending a castle against waves of enemies and bosses. There are different enemy types in this game mode, with the most basic enemy approaching the door, and when close enough, exploding and dealing damage to the gate of the castle. The game ends when the players successfully defend the castle for over 7 minutes and defeat all bosses, or when the castle's gate is fully destroyed or when all players are killed.
+
+<img width="1440" height="650" alt="image" src="https://github.com/user-attachments/assets/1df1b699-4eeb-4561-ab97-e5eaeb7a7077" />
+
+Although Junkenstein's Revenge is a 3D FPS, I found the enemy types and overall concept to be very intriguing and something I would want to emulate in my game. The two enemy types I was most curious about were the Zomnics and Zombardiers. The Zomnics are the basic enemy type I mentioned above, who simply ignore the player, approach the door and explode on impact. The Zombardiers are quite different, however, as they do not approach the door and instead shoot projectiles at the players from a distance and can indirectly cause damage to the gate. The Zombardiers also have much more health than the Zomnics. I found this enemy type to be very interesting, and while it's not something I'd like to directly copy, the Zombardier's health size is handy to know if I would like to include a brute-type enemy in my game.
+
+I personally really like Junkenstein's Revenge. I think it's very fun to play, even if it tends to get very predictable and boring after multiple playthroughs. When researching this game mode, this seemed to be the consensus online, with magazines such as PC Gamer calling the game mode "shallow" [(Lahti, 2016)](https://www.pcgamer.com/junkensteins-revenge-guide/) and The Courier calling it "a little two-dimensional" [(Tylden-Pattenson, 2017)](https://www.thecourieronline.co.uk/overwatchs-halloween-terror-returns-junkensteins-revenge-new-loot/)
+
+## The Art Style:
+
+### Hotline Miami:
+Hotline Miami is a 2D pixel-top-down action shooter developed by Swedish studio Dennaton Games. Released in 2012 on PC, Hotline Miami has been called one of the greatest games of all time, placing 84th in GameRadar's top 100 list of greatest games of all time (West, 2015). Hotline Miami is about an unnamed protagonist who goes on a violent murder spree, killing the local Russian Mafia in 1989 Miami. 
+
 Age rating for this game is PEGI 12
 
 Enemies and gameplay loop: Junkenstein's Revenge from Overwatch
