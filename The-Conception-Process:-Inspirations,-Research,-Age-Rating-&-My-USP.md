@@ -22,7 +22,8 @@ I personally really like Junkenstein's Revenge. It's very fun to play, even if i
 ## Hotline Miami:
 Hotline Miami is a 2D pixel-top-down action shooter developed by Swedish studio Dennaton Games. Developed by only two people and released in 2012 on PC, Hotline Miami has been called one of the greatest games of all time, placing 84th in GameRadar's top 100 list of greatest games of all time (Boyd et al., 2015). Hotline Miami is about an unnamed protagonist who goes on a violent murder spree, killing the local Russian Mafia in 1989 Miami.
 
-<img width="300" height="374" alt="image" src="https://github.com/user-attachments/assets/71a8f520-a26a-4952-b35e-849991ee8ec2" />
+<img width="737" height="374" alt="image" src="https://github.com/user-attachments/assets/18ed51f9-8be2-47fe-a62a-f11af630e763" />
+
 
 Very much like my game, Hotline Miami is a twin stick shooter. When the game was released, there was some criticism about the control scheme, with Game Informer calling the controls "clunky" (Reeves, 2013). Researching into the control scheme, Hotline Miami has a heavy reliance on the left and right mouse buttons, which control nearly everything in the game.
 
