@@ -13,3 +13,13 @@ BockClock and rbf1138 (2012) What are the default keyboard controls?, GameFAQs. 
 Boyd, G. et al. (2015) The 100 best games ever, GamesRadar+ (via the Wayback Machine). Available at: https://web.archive.org/web/20150319223433/http://www.gamesradar.com/best-games-ever/ (Accessed: September 2025).
 
 Reeves, B. (2012) Hotline Miami Review, Game Informer. Available at: https://gameinformer.com/games/hotline_miami/b/pc/archive/2012/11/05/hotline-miami-review.aspx (Accessed: September 2025).
+
+# Main Game:
+
+Brafedr and Zer0Cool (2020) How do I make something happen every 3 or any amout of seconds?, Unity Discussions. Available at: https://discussions.unity.com/t/how-do-i-make-something-happen-every-3-or-any-amout-of-seconds/807446 (Accessed: September 2025). 
+
+Lesiakower (2023) House, Trees, Pixel royalty-free stock illustration, Pixabay. Available at: https://pixabay.com/illustrations/house-trees-pixel-village-8110961/ (Accessed: September 2025).
+
+PekkeDev (2020) Random Enemy Spawner - Unity 2D Tutorial (NEW), YouTube. Available at: https://www.youtube.com/watch?v=LolizpUd3QQ (Accessed: September 2025).
+
+VectorPixelStar (2022) Home icon, Shutterstock. Available at: https://www.shutterstock.com/image-vector/home-icon-house-sticker-pixel-art-2188500323?dd_referrer=https%3A%2F%2Fwww.shutterstock.com%2Fsearch%2Fpixel-house%3Fdd_referrer%3Dhttps%253A%252F%252Fwww.google.com%252F (Accessed: September 2025). 
