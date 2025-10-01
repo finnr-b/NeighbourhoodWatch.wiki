@@ -24,7 +24,7 @@ Hotline Miami is a 2D pixel-top-down action shooter developed by Swedish studio 
 
 <img width="737" height="374" alt="image" src="https://github.com/user-attachments/assets/18ed51f9-8be2-47fe-a62a-f11af630e763" />
 
-Very much like my game concept, Hotline Miami is a twin-stick shooter. When the game was released, it received some criticism regarding the control scheme, with Game Informer describing the controls as "clunky" (Reeves, 2013). Researching into the control scheme, Hotline Miami has a heavy reliance on the left and right mouse buttons, which control nearly everything in the game. Many of the things the player can do in the game are assigned to the same two buttons, which can be quite inconvenient. 
+Very much like my game concept, Hotline Miami is a twin-stick shooter. When the game was released, it received some criticism regarding the control scheme, with Game Informer describing the controls as "clunky" [(Reeves, 2013)](https://gameinformer.com/games/hotline_miami/b/pc/archive/2012/11/05/hotline-miami-review.aspx). Researching into the control scheme, Hotline Miami has a heavy reliance on the left and right mouse buttons, which control nearly everything in the game. Many of the things the player can do in the game are assigned to the same two buttons, which can be quite inconvenient. 
 
 <img width="750" height="560" alt="image" src="https://github.com/user-attachments/assets/4a72f6a2-820b-4129-b35c-c5e5e2b8086e" />
 
