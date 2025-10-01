@@ -28,7 +28,7 @@ Very much like my game concept, Hotline Miami is a twin-stick shooter. When the 
 
 <img width="750" height="560" alt="image" src="https://github.com/user-attachments/assets/4a72f6a2-820b-4129-b35c-c5e5e2b8086e" />
 
-For my game, I will keep the controls simple, using only the WASD movement and the left mouse click to fire the gun.
+For my game, I will keep the controls simple, using only the WASD movement, the left mouse click to fire the gun and Esc to pause the game.
 
 ## Metal Gear & Metal Gear 2: Solid Snake:
 
