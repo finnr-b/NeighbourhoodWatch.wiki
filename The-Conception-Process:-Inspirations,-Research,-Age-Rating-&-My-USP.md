@@ -30,12 +30,14 @@ Very much like my game concept, Hotline Miami is a twin-stick shooter. When the 
 
 For my game, I will keep the controls simple, using only the WASD movement, the left mouse click to fire the gun and Esc to pause the game.
 
-## Metal Gear & Metal Gear 2: Solid Snake:
+## Metal Gear, Metal Gear 2: Solid Snake and Stardew Valley:
 
-Metal Gear & Metal Gear 2: Solid Snake are 2D top-down stealth shooters developed and published by Konami. Metal Gear was released in 1987, while Solid Snake was released three years later in 1990. Both games were originally released for the MSX2 and have since been re-released on modern systems.
+Metal Gear & Metal Gear 2: Solid Snake are 2D top-down stealth shooters developed and published by Konami. Metal Gear was released in 1987, while Solid Snake was released three years later in 1990. Both games were originally released for the MSX2 and have since been re-released on modern systems. In these games, you play as Solid Snake, an operative tasked with rescuing hostages and destroying an armoured tank capable of launching nuclear missiles.
 
-While the gameplay doesn't fit with my overall game concept, I liked the art style of the game, especially the enemy sprites as seen here:
+Stardew Valley is a 2D top-down farming life simulation game developed by ConcernedApe and originally released in 2016 on PC before receiving further releases on PlayStation and Xbox. In Stardew, you play as a character who has been left a farm by their deceased grandfather. You rebuild the farm and seek to make connections with people in the village nearby.
+
+While the gameplay of all three of these games does not fit at all with my overall game concept, I did like the art style of the games. I liked the enemy sprites found in Metal Gear, as seen here:
 <img width="1200" height="500" alt="image" src="https://github.com/user-attachments/assets/0a9b2311-d169-4a9d-a349-7d7043ad665b" />
 
-
+I also really like the environments found in Stardew Valley.
 Age rating for this game is PEGI 12
