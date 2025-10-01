@@ -8,6 +8,8 @@ Tassi, P. (2016) Overwatch’s Junkenstein Halloween Brawl Points To A Potential
 Tylden-Pattenson, R. (2017) Overwatch’s Halloween Terror Returns with Junkenstein’s Revenge and All-New Loot, The Courier. Available at: https://www.thecourieronline.co.uk/overwatchs-halloween-terror-returns-junkensteins-revenge-new-loot/ (Accessed: September 2025).
 
 ## Hotline Miami:
+Aidepogol2 (2014) Hotline Miami, Logopedia. Available at: https://logos.fandom.com/wiki/Hotline_Miami (Accessed: September 2025). 
+
 BockClock and rbf1138 (2012) What are the default keyboard controls?, GameFAQs. Available at: https://gamefaqs.gamespot.com/boards/676011-hotline-miami/64817390 (Accessed: September 2025).
 
 Boyd, G. et al. (2015) The 100 best games ever, GamesRadar+ (via the Wayback Machine). Available at: https://web.archive.org/web/20150319223433/http://www.gamesradar.com/best-games-ever/ (Accessed: September 2025).
