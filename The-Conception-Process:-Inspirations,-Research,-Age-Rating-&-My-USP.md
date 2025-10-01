@@ -11,7 +11,7 @@ For the games I’ve mentioned above, I've gone in-depth into their gameplay, ar
 ## Junkenstein's Revenge
 My main inspiration for the gameplay loop is _Junkenstein's Revenge_. Released on Halloween 2016, this is a wave-based game mode in the PVP FPS _Overwatch_, developed by the American game studio Blizzard Entertainment. _Junkenstein's Revenge_ was introduced as a seasonal game mode and has returned every year since then on PlayStation, Xbox and PC.
 
-In this game mode, you and three other players are tasked with defending a castle against waves of enemies and bosses. There are different enemy types in this game mode, with the most basic enemy approaching the door, and when close enough, exploding and dealing damage to the gate of the castle. The game ends when the players successfully defend the castle for over 7 minutes and defeat all bosses, or when the castle's gate is fully destroyed or when all players are killed.
+In this game mode, you and three other players are tasked with defending a castle against waves of enemies and bosses. There are different enemy types in this game mode, with the most basic enemy approaching the door, and when close enough, exploding and dealing damage to the gate of the castle. The game ends when the players have successfully defended the castle for over 7 minutes and defeated all bosses, or when the castle's gate is fully destroyed or when all players are killed.
 
 <img width="720" height="400" alt="image" src="https://github.com/user-attachments/assets/1df1b699-4eeb-4561-ab97-e5eaeb7a7077" />
 
@@ -24,11 +24,18 @@ Hotline Miami is a 2D pixel-top-down action shooter developed by Swedish studio 
 
 <img width="737" height="374" alt="image" src="https://github.com/user-attachments/assets/18ed51f9-8be2-47fe-a62a-f11af630e763" />
 
+Very much like my game concept, Hotline Miami is a twin-stick shooter. When the game was released, it received some criticism regarding the control scheme, with Game Informer describing the controls as "clunky" (Reeves, 2013). Researching into the control scheme, Hotline Miami has a heavy reliance on the left and right mouse buttons, which control nearly everything in the game. Many of the things the player can do in the game are assigned to the same two buttons, which can be quite inconvenient. 
 
-Very much like my game, Hotline Miami is a twin stick shooter. When the game was released, there was some criticism about the control scheme, with Game Informer calling the controls "clunky" (Reeves, 2013). Researching into the control scheme, Hotline Miami has a heavy reliance on the left and right mouse buttons, which control nearly everything in the game.
+<img width="750" height="560" alt="image" src="https://github.com/user-attachments/assets/4a72f6a2-820b-4129-b35c-c5e5e2b8086e" />
+
+For my game, I will keep the controls simple, using only the WASD movement and the left mouse click to fire the gun.
+
+## Metal Gear & Metal Gear 2: Solid Snake:
+
+Metal Gear & Metal Gear 2: Solid Snake are 2D top-down stealth shooters developed and published by Konami. Metal Gear was released in 1987, while Solid Snake was released three years later in 1990. Both games were originally released for the MSX2 and have since been re-released on modern systems.
+
+While the gameplay doesn't fit with my overall game concept, I liked the art style of the game, especially the enemy sprites as seen here:
+<img width="1200" height="500" alt="image" src="https://github.com/user-attachments/assets/0a9b2311-d169-4a9d-a349-7d7043ad665b" />
+
 
 Age rating for this game is PEGI 12
-
-Enemies and gameplay loop: Junkenstein's Revenge from Overwatch
-
-Art style: Hotline Miami, Metal Gear & Metal Gear 2: Solid Snake, Stardew Valley
