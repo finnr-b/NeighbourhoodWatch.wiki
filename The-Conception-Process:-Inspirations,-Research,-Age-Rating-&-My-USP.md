@@ -27,11 +27,13 @@ I personally really like _Junkenstein's Revenge_, having been a long-time player
 _Hotline Miami_ is a 2D pixel-top-down action shooter developed by Swedish studio Dennaton Games. Developed by only two people and released in 2012 on PC, _Hotline Miami_ has been called one of the greatest games of all time, placing 84th in _GameRadar_'s top 100 list of greatest games of all time (Boyd et al., 2015). _Hotline Miami_ is about an unnamed protagonist who goes on a violent murder spree, killing the local Russian Mafia in 1989 Miami.
 
 <img width="737" height="374" alt="image" src="https://github.com/user-attachments/assets/18ed51f9-8be2-47fe-a62a-f11af630e763" />
+
 _Figure 2: Hotline Miami Logo (Aidepogol2, 2014)_
 
 Very much like my game concept, _Hotline Miami_ is a twin-stick shooter. When the game was released, it received some criticism regarding the control scheme, with _Game Informer_ describing the controls as "_clunky_" [(Reeves, 2013)](https://gameinformer.com/games/hotline_miami/b/pc/archive/2012/11/05/hotline-miami-review.aspx). Researching into the control scheme, _Hotline Miami_ has a heavy reliance on the left and right mouse buttons, which control nearly everything in the game. Many of the things the player can do in the game are assigned to the same two buttons, which can be quite inconvenient. 
 
 <img width="750" height="560" alt="image" src="https://github.com/user-attachments/assets/4a72f6a2-820b-4129-b35c-c5e5e2b8086e" />
+
 _Figure 3: Hotline Miami Keyboard Controls (BockClock and rbf1138, 2012)_
 
 For my game, I will keep the controls simple and easy to understand, using only the WASD movement, the left mouse click to fire the gun and Esc to pause the game.
@@ -44,6 +46,7 @@ Stardew Valley is a 2D top-down farming life simulation game developed by Concer
 
 While the gameplay of all three of these games do not fit at all with my overall game concept, I did like the art style of the games. I liked the enemy sprites found in Metal Gear, as seen here:
 <img width="1200" height="500" alt="image" src="https://github.com/user-attachments/assets/0a9b2311-d169-4a9d-a349-7d7043ad665b" />
+
 _Figure 4: Metal Gear Enemy Sprite Design (Deathbringer and Keenfan1990)_
 
 I also really like some of the environment design found in Stardew Valley:
