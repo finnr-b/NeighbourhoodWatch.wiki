@@ -6,7 +6,7 @@ I plan to include a fully functional endless game loop, where enemies continue t
 # Inspirations:
 To help me understand what kind of game I want, I needed to research games which were currently in the market to gain an understanding of what is already available, and also to draw inspiration for my own game.
 
-Out of the many games I researched and reviewed, I have shortlisted five games which I found of most interest, which would inspire me in the development of my game concept. These games are _Junkenstein's Revenge_ (Blizzard Entertainment, 2016), _Hotline Miami_ (Dennaton Games, 2012), _Metal Gear_ & _Metal Gear 2: Solid Snake_ (Konami, 1987 & 1990), and _Stardew Valley_ (ConcernedApe, 2016).
+Out of the many games I researched and reviewed, I have shortlisted five games which I found of most interest and those which would inspire me the most in the development of my game concept. These games are _Junkenstein's Revenge_ (Blizzard Entertainment, 2016), _Hotline Miami_ (Dennaton Games, 2012), _Metal Gear_ & _Metal Gear 2: Solid Snake_ (Konami, 1987 & 1990), and _Stardew Valley_ (ConcernedApe, 2016).
 
 For the aforementioned games, I've carried out in-depth reviews and deep analyses of their gameplay, art styles, and reasons why I like or dislike their design choices. While they may not share the same genres or art styles as what I'm going for, these games are helpful nonetheless.
 
@@ -54,5 +54,10 @@ I also really like some of the environment design found in Stardew Valley, parti
 
 <img width="750" height="400" alt="image" src="https://github.com/user-attachments/assets/5bd7b120-1db4-449c-abf7-ad4e57fa805d" />
 
+_Figure 5: Stardew Valley Grass Textures (MochiBubs, 2021)_
+
+# My USPs and Age Rating:
+
+Having researched and gone in-depth into five particular games.
 
 Age rating for this game is PEGI 12
