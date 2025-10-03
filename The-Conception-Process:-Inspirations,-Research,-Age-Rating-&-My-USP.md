@@ -46,7 +46,7 @@ Stardew Valley is a 2D top-down farming life simulation game developed by Concer
 
 While the gameplay of all three of these games do not fit at all with my overall game concept, I did like the art style of the games. I liked the enemy sprites found in Metal Gear, as seen here:
 
-<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/0a9b2311-d169-4a9d-a349-7d7043ad665b" />
+<img width="800" height="300" alt="image" src="https://github.com/user-attachments/assets/0a9b2311-d169-4a9d-a349-7d7043ad665b" />
 
 _Figure 4: Metal Gear Enemy Sprite Design (Deathbringer and Keenfan1990)_
 
