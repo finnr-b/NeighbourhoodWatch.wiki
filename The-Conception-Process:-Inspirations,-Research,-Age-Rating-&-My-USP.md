@@ -56,8 +56,10 @@ I also really like some of the environment design found in Stardew Valley, parti
 
 _Figure 5: Stardew Valley Grass Textures (MochiBubs, 2021)_
 
-# My USPs and Age Rating:
+# Overall thoughts, my USPs and Age Rating:
 
-Having researched and gone in-depth into five particular games.
+With _Neighbourhood Watch_, 
+
+Having researched and gone in-depth into five particular games,
 
 Age rating for this game is PEGI 12
