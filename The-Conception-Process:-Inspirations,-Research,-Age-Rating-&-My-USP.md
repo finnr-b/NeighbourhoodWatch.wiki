@@ -52,7 +52,7 @@ _Figure 4: Metal Gear Enemy Sprite Design (Deathbringer and Keenfan1990)_
 
 I also really like some of the environment design found in Stardew Valley, particularly the grass textures as seen here:
 
-<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/5bd7b120-1db4-449c-abf7-ad4e57fa805d" />
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/5bd7b120-1db4-449c-abf7-ad4e57fa805d" />
 
 
 Age rating for this game is PEGI 12
