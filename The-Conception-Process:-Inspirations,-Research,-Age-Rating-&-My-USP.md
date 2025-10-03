@@ -40,7 +40,7 @@ For my game, I will keep the controls simple and easy to understand, using only 
 
 ## Metal Gear, Metal Gear 2: Solid Snake and Stardew Valley:
 
-_Metal Gear_ & _Metal Gear 2: Solid Snake_ are 2D top-down stealth shooters developed and published by Konami. Metal Gear was released in 1987, while Solid Snake was released three years later in 1990. Both games were originally released for the MSX2 and have since been re-released on modern systems. In these games, you play as Solid Snake, an operative tasked with rescuing hostages and destroying an armoured tank capable of launching nuclear missiles.
+_Metal Gear_ & _Metal Gear 2: Solid Snake_ are 2D top-down stealth shooters directed by legendary game developer Hideo Kojima and developed & published by Konami. Metal Gear was released in 1987, while Solid Snake was released three years later in 1990. Both games were originally released for the MSX2 and have since been re-released on modern systems. In these games, you play as Solid Snake, an operative tasked with rescuing hostages and destroying an armoured tank capable of launching nuclear missiles.
 
 Stardew Valley is a 2D top-down farming life simulation game developed by ConcernedApe and originally released in 2016 on PC before receiving further releases on PlayStation and Xbox. In Stardew, you play as a character whose deceased grandfather has left a farm. You rebuild the farm and seek to establish connections with people in the nearby village.
 
