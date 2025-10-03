@@ -7,6 +7,8 @@ Tassi, P. (2016) Overwatch’s Junkenstein Halloween Brawl Points To A Potential
 
 Tylden-Pattenson, R. (2017) Overwatch’s Halloween Terror Returns with Junkenstein’s Revenge and All-New Loot, The Courier. Available at: https://www.thecourieronline.co.uk/overwatchs-halloween-terror-returns-junkensteins-revenge-new-loot/ (Accessed: September 2025).
 
+VIK7ORIO (2018) Junkenstein’s Revenge 2018 Gameplay [Overwatch], YouTube. Available at: https://www.youtube.com/watch?v=VG_IdSDi_fQ (Accessed: September 2025).
+
 ## Hotline Miami:
 Aidepogol2 (2014) Hotline Miami, Logopedia. Available at: https://logos.fandom.com/wiki/Hotline_Miami (Accessed: September 2025). 
 
@@ -15,6 +17,11 @@ BockClock and rbf1138 (2012) What are the default keyboard controls?, GameFAQs. 
 Boyd, G. et al. (2015) The 100 best games ever, GamesRadar+ (via the Wayback Machine). Available at: https://web.archive.org/web/20150319223433/http://www.gamesradar.com/best-games-ever/ (Accessed: September 2025).
 
 Reeves, B. (2012) Hotline Miami Review, Game Informer. Available at: https://gameinformer.com/games/hotline_miami/b/pc/archive/2012/11/05/hotline-miami-review.aspx (Accessed: September 2025).
+
+## Metal Gear, Metal Gear 2: Solid Snake and Stardew Valley:
+Deathbringer and Keenfan1990 (no date) Enemies, The Spriters Resource. Available at: https://www.spriters-resource.com/msx2/metalgear/asset/22528/ (Accessed: September 2025).
+
+MochiBubs (2021) What’s wrong with the grass?, Stardew Valley Forums. Available at: https://forums.stardewvalley.net/threads/whats-wrong-with-the-grass.6668/ (Accessed: September 2025).
 
 # Main Game:
 
