@@ -31,7 +31,11 @@ BMo (2022b) How To DAMAGE Enemies in Unity, YouTube. Available at: https://www.y
 
 BMo (2023) Easy Enemy Health Bars in Unity, YouTube. Available at: https://www.youtube.com/watch?v=_lREXfAMUcE (Accessed: September 2025). 
 
-Brafedr and Zer0Cool (2020) How do I make something happen every 3 or any amout of seconds?, Unity Discussions. Available at: https://discussions.unity.com/t/how-do-i-make-something-happen-every-3-or-any-amout-of-seconds/807446 (Accessed: September 2025). 
+Brafedr and Zer0Cool (2020) How do I make something happen every 3 or any amout of seconds?, Unity Discussions. Available at: https://discussions.unity.com/t/how-do-i-make-something-happen-every-3-or-any-amout-of-seconds/807446 (Accessed: September 2025).
+
+chasersgaming (2020a) SMS Soldier, itch.io. Available at: https://chasersgaming.itch.io/rpg-asset-character-soldier-sms (Accessed: 03 October 2025).
+
+chasersgaming (2020b) NES Soldier, itch.io. Available at: https://chasersgaming.itch.io/brawler-asset-character-soldier-nes (Accessed: 03 October 2025).
 
 Lesiakower (2023) House, Trees, Pixel royalty-free stock illustration, Pixabay. Available at: https://pixabay.com/illustrations/house-trees-pixel-village-8110961/ (Accessed: September 2025).
 
