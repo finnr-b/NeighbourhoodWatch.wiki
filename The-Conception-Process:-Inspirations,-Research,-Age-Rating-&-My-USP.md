@@ -56,10 +56,10 @@ I also really like some of the environment design found in Stardew Valley, parti
 
 _Figure 5: Stardew Valley Grass Textures (MochiBubs, 2021)_
 
-# Overall thoughts, my USPs and Age Rating:
+# Overall Thoughts, my USPs and Age Rating:
 
-With _Neighbourhood Watch_, 
+With _Neighbourhood Watch_, I plan for the age rating to be PEGI 12. My target audience for _Neighbourhood Watch_ is young teens to adults. The gun violence and the story concept are not appropriate for younger children, but my game will not feature any blood or gore. The research I've done into the five games has been very helpful to what I want my game concept to be, particularly _Junkenstein's Revenge_ & _Hotline Miami_. 
 
-Having researched and gone in-depth into five particular games,
+The main USP for my game is the replayability, trying to see how long the player can last against the endless hordes of enemies. I also plan to make the controls of my game very simplistic, to avoid the overcomplication present in the control scheme of _Hotline Miami_. _Junkenstein's Revenge_ also helped me gain inspiration for the enemy types I would like to include in my game with the _Zomnics_ and _Zombardiers_, providing a blueprint of what my enemy types could be like.
 
-Age rating for this game is PEGI 12
+Something I'd like to implement as a stretch goal is character animation. I've imported character sprites before, but never character animations. I imported a small idle animation before in my last 3D game, which was a cooking sim called Smash and Sizzle, and I would like to learn how to import 2D character animations in Unity to further build my confidence, although this is not of high priority.
