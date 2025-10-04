@@ -25,10 +25,18 @@ MochiBubs (2021) What’s wrong with the grass?, Stardew Valley Forums. Availabl
 
 # Main Game:
 
+BMo (2022a) 5 Minute Top Down Shooter Unity Tutorial, YouTube. Available at: https://www.youtube.com/watch?v=LqrAbEaDQzc (Accessed: September 2025).
+
+BMo (2022b) How To DAMAGE Enemies in Unity, YouTube. Available at: https://www.youtube.com/watch?v=anHxFtiVuiE (Accessed: September 2025).
+
+BMo (2023) Easy Enemy Health Bars in Unity, YouTube. Available at: https://www.youtube.com/watch?v=_lREXfAMUcE (Accessed: September 2025). 
+
 Brafedr and Zer0Cool (2020) How do I make something happen every 3 or any amout of seconds?, Unity Discussions. Available at: https://discussions.unity.com/t/how-do-i-make-something-happen-every-3-or-any-amout-of-seconds/807446 (Accessed: September 2025). 
 
 Lesiakower (2023) House, Trees, Pixel royalty-free stock illustration, Pixabay. Available at: https://pixabay.com/illustrations/house-trees-pixel-village-8110961/ (Accessed: September 2025).
 
 PekkeDev (2020) Random Enemy Spawner - Unity 2D Tutorial (NEW), YouTube. Available at: https://www.youtube.com/watch?v=LolizpUd3QQ (Accessed: September 2025).
+
+The RealTime Essentials (2022) Creating an ANIMATION from SPRITE SHEETS in Unity!, YouTube. Available at: https://www.youtube.com/watch?v=87cF8jqVpBA (Accessed: 03 October 2025).
 
 VectorPixelStar (2022) Home icon, Shutterstock. Available at: https://www.shutterstock.com/image-vector/home-icon-house-sticker-pixel-art-2188500323?dd_referrer=https%3A%2F%2Fwww.shutterstock.com%2Fsearch%2Fpixel-house%3Fdd_referrer%3Dhttps%253A%252F%252Fwww.google.com%252F (Accessed: September 2025). 
