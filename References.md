@@ -25,22 +25,25 @@ MochiBubs (2021) What’s wrong with the grass?, Stardew Valley Forums. Availabl
 
 # Main Game:
 
-BMo (2022a) 5 Minute Top Down Shooter Unity Tutorial, YouTube. Available at: https://www.youtube.com/watch?v=LqrAbEaDQzc (Accessed: September 2025).
+BMo (2022a) 5 Minute Top Down Shooter Unity Tutorial, YouTube. Available at:[ https://www.youtube.com/watch?v=LqrAbEaDQzc](https://www.youtube.com/watch?v=LqrAbEaDQzc) (Accessed: 13 September 2025).
 
-BMo (2022b) How To DAMAGE Enemies in Unity, YouTube. Available at: https://www.youtube.com/watch?v=anHxFtiVuiE (Accessed: September 2025).
+BMo (2022b) How To DAMAGE Enemies in Unity, YouTube. Available at:[ https://www.youtube.com/watch?v=anHxFtiVuiE](https://www.youtube.com/watch?v=anHxFtiVuiE) (Accessed: 13 September 2025).
 
-BMo (2023) Easy Enemy Health Bars in Unity, YouTube. Available at: https://www.youtube.com/watch?v=_lREXfAMUcE (Accessed: September 2025). 
+BMo (2023) Easy Enemy Health Bars in Unity, YouTube. Available at:[ https://www.youtube.com/watch?v=_lREXfAMUcE](https://www.youtube.com/watch?v=_lREXfAMUcE) (Accessed: 13 September 2025).
 
-Brafedr and Zer0Cool (2020) How do I make something happen every 3 or any amout of seconds?, Unity Discussions. Available at: https://discussions.unity.com/t/how-do-i-make-something-happen-every-3-or-any-amout-of-seconds/807446 (Accessed: September 2025).
+Brafedr and Zer0Cool (2020) How do I make something happen every 3 or any amout of seconds?, Unity Discussions. Available at:[ https://discussions.unity.com/t/how-do-i-make-something-happen-every-3-or-any-amout-of-seconds/807446](https://discussions.unity.com/t/how-do-i-make-something-happen-every-3-or-any-amout-of-seconds/807446) (Accessed: 21 September 2025).
 
-chasersgaming (2020a) SMS Soldier, itch.io. Available at: https://chasersgaming.itch.io/rpg-asset-character-soldier-sms (Accessed: 03 October 2025).
+chasersgaming (2020a) SMS Soldier, itch.io. Available at:[ https://chasersgaming.itch.io/rpg-asset-character-soldier-sms](https://chasersgaming.itch.io/rpg-asset-character-soldier-sms) (Accessed: 03 October 2025).
 
-chasersgaming (2020b) NES Soldier, itch.io. Available at: https://chasersgaming.itch.io/brawler-asset-character-soldier-nes (Accessed: 03 October 2025).
+chasersgaming (2020b) NES Soldier, itch.io. Available at:[ https://chasersgaming.itch.io/brawler-asset-character-soldier-nes](https://chasersgaming.itch.io/brawler-asset-character-soldier-nes) (Accessed: 03 October 2025).
 
-Lesiakower (2023) House, Trees, Pixel royalty-free stock illustration, Pixabay. Available at: https://pixabay.com/illustrations/house-trees-pixel-village-8110961/ (Accessed: September 2025).
+Jake Makes Games (2022) Simple Enemy Follow AI in ONE MINUTE in Unity!, YouTube. Available at: https://www.youtube.com/watch?v=4zAN5QBwGt8 (Accessed 13 September 2025)
 
-PekkeDev (2020) Random Enemy Spawner - Unity 2D Tutorial (NEW), YouTube. Available at: https://www.youtube.com/watch?v=LolizpUd3QQ (Accessed: September 2025).
+Lesiakower (2023) House, Trees, Pixel royalty-free stock illustration, Pixabay. Available at:[ https://pixabay.com/illustrations/house-trees-pixel-village-8110961/](https://pixabay.com/illustrations/house-trees-pixel-village-8110961/) (Accessed: 13 September 2025).
 
-The RealTime Essentials (2022) Creating an ANIMATION from SPRITE SHEETS in Unity!, YouTube. Available at: https://www.youtube.com/watch?v=87cF8jqVpBA (Accessed: 03 October 2025).
+PekkeDev (2020) Random Enemy Spawner - Unity 2D Tutorial (NEW), YouTube. Available at:[ https://www.youtube.com/watch?v=LolizpUd3QQ](https://www.youtube.com/watch?v=LolizpUd3QQ) (Accessed: 21 September 2025).
 
-VectorPixelStar (2022) Home icon, Shutterstock. Available at: https://www.shutterstock.com/image-vector/home-icon-house-sticker-pixel-art-2188500323?dd_referrer=https%3A%2F%2Fwww.shutterstock.com%2Fsearch%2Fpixel-house%3Fdd_referrer%3Dhttps%253A%252F%252Fwww.google.com%252F (Accessed: September 2025). 
+Security Update Advisory (2025) Unity. Available at: https://unity.com/security/sept-2025-01 (Accessed: 03 October 2025).
+The RealTime Essentials (2022) Creating an ANIMATION from SPRITE SHEETS in Unity!, YouTube. Available at:[ https://www.youtube.com/watch?v=87cF8jqVpBA](https://www.youtube.com/watch?v=87cF8jqVpBA) (Accessed: 03 October 2025).
+
+VectorPixelStar (2022) Home icon, Shutterstock. Available at:[ https://www.shutterstock.com/image-vector/home-icon-house-sticker-pixel-art-2188500323?dd_referrer=https%3A%2F%2Fwww.shutterstock.com%2Fsearch%2Fpixel-house%3Fdd_referrer%3Dhttps%253A%252F%252Fwww.google.com%252F](https://www.shutterstock.com/image-vector/home-icon-house-sticker-pixel-art-2188500323?dd_referrer=https%3A%2F%2Fwww.shutterstock.com%2Fsearch%2Fpixel-house%3Fdd_referrer%3Dhttps%253A%252F%252Fwww.google.com%252F) (Accessed: 19 September 2025).
