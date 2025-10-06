@@ -14,6 +14,9 @@ This script allows the player to move up, down, left and right as well as fire t
     private Vector2 moveInput;
     public Gun gun;
 
+    public float fireRate = 0.1f;
+    private float nextFireTime = 0f;
+
     Vector2 moveDirection;
     Vector2 mousePosition;
 
@@ -33,9 +36,10 @@ This script allows the player to move up, down, left and right as well as fire t
         moveDirection = new Vector2(moveInput.x, moveInput.y).normalized;
         mousePosition = Camera.main.ScreenToWorldPoint(Input.mousePosition);
 
-        if (Input.GetMouseButtonDown(0))
+        if (Input.GetMouseButton(0) && Time.time >= nextFireTime)
         {
             gun.Fire();
+            nextFireTime = Time.time + fireRate;
         }
     }
 
