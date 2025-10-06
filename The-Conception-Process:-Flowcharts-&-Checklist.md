@@ -13,4 +13,5 @@ This flowchart illustrates the player's objectives and what happens if the playe
 # Checklist:
 This checklist contains the essential goals I want to complete for _Neighbourhood Watch_. I've also included two stretch goals I could work on, depending on how much time I have to implement them:
 
-<img width="305" height="580" alt="Screenshot 2025-10-05 at 13 03 05" src="https://github.com/user-attachments/assets/9454b75f-d51d-4b04-9c1d-4d013f2dee39" />
+<img width="275" height="500" alt="image" src="https://github.com/user-attachments/assets/852a6e41-428a-415d-ad35-4cb89ba83fe4" />
+
