@@ -6,7 +6,7 @@ I plan to include a fully functional endless game loop, where enemies continue t
 # Inspirations:
 To help me understand the kind of game I want to develop, I researched games currently available in the market to gain an understanding of what is already available and to draw inspiration for my own game.
 
-Out of the many games I researched and reviewed, I have shortlisted five games which I found most interesting and that would inspire me the most in the development of my game concept. These games are _Junkenstein's Revenge_ (Blizzard Entertainment, 2016), _Hotline Miami_ (Dennaton Games, 2012), _Metal Gear_ & _Metal Gear 2: Solid Snake_ (Konami, 1987 and 1990), and _Stardew Valley_ (ConcernedApe, 2016).
+Out of the many games I researched and reviewed, I have shortlisted five games which I found most interesting and that would inspire me the most in the development of my game concept. These games are _Junkenstein's Revenge_ (Blizzard Entertainment, 2016), _Hotline Miami_ (Dennaton Games, 2012), _Metal Gear_ and _Metal Gear 2: Solid Snake_ (Konami, 1987 and 1990), and _Stardew Valley_ (ConcernedApe, 2016).
 
 For the games mentioned above, I have carried out in-depth reviews and deep analyses of their gameplay, art styles, and reasons why I like or dislike their design choices. While they may not share the same genres or art styles as what I'm going for, these games are helpful nonetheless.
 
@@ -53,16 +53,16 @@ _Metal Gear_ and _Metal Gear 2: Solid Snake_ are 2D top-down stealth shooters di
 
 _Metal Gear 1 and 2_ are considered to be very influential games, with _GameRadar_ crediting them as some of the first mainstream stealth games ever made [(Patterson, 2009)](https://www.gamesradar.com/the-sneaky-history-of-stealth-games/).
 
-I liked the enemy sprites found in Metal Gear, which are shown here in Figure 4:
+I liked the enemy sprites found in _Metal Gear_, which are shown here in Figure 4:
 
 <img width="800" height="300" alt="image" src="https://github.com/user-attachments/assets/0a9b2311-d169-4a9d-a349-7d7043ad665b" />
 
 _Figure 4: Metal Gear Enemy Sprite Design (Deathbringer and Keenfan1990)_
 
-These enemy sprites are something I'd like to emulate in my game. I plan to do this by finding similar-looking assets in either the Unity Asset Store, Fab or itch.io.
+These enemy sprites are something I'd like to emulate in my game. I plan to do this by finding similar-looking assets in either the _Unity Asset Store_, _Fab_ or _itch.io_.
 
 ### Stardew Valley
-_Stardew Valley_ is a 2D top-down farming life simulation game developed by ConcernedApe and was originally released in 2016 on PC before receiving further releases on PlayStation and Xbox. In _Stardew_, you play as a character whose deceased grandfather has left you a farm in his will. You rebuild and build up the farm and seek to establish connections with people in the nearby village.
+_Stardew Valley_ is a 2D top-down farming life simulation game developed by ConcernedApe and was originally released in 2016 on PC before receiving further releases on PlayStation and Xbox. In _Stardew Valley_, you play as a character whose deceased grandfather has left you a farm in his will. You rebuild and build up the farm and seek to establish connections with people in the nearby village.
 
 _Stardew Valley_ received critical acclaim when released, being nominated for Best Game at the 2017 BAFTA Game Awards [(BAFTA, 1:33:00-1:33:15, 2017)](https://youtu.be/YnsWnlY2GJI?si=T-_TLZvjA3XWiw3P&t=5580)
 
@@ -78,10 +78,10 @@ For the grass in my game, I'd like to create the texture for it myself, as I'm s
 
 With _Neighbourhood Watch_, the target audience I am aiming for is young teens to adults. I consider the gun violence and the story concept to be inappropriate for younger children. Although I do not intend for my game to feature any blood or gore, I still believe the game would receive a PEGI 12 age rating. 
 
-The research I've done into the five games has been invaluable in helping me figure out what I want my game concept to be, particularly _Junkenstein's Revenge_ & _Hotline Miami_. The main USP of my game is its replayability, which I hope will encourage players to try to see how long they can last against the endless hordes of enemies. 
+The research I've done into the five games has been invaluable in helping me figure out what I want my game concept to be, particularly _Junkenstein's Revenge_ and _Hotline Miami_. The main USP of my game is its replayability, which I hope will encourage players to try to see how long they can last against the endless hordes of enemies. 
 
-Taking into account what I learnt during my research, I want to make my game easy to play, so I plan to make the controls of my game very simplistic, to avoid the overcomplication present in the control scheme of Hotline Miami. _Junkenstein's Revenge_ also helped me gain inspiration for the enemy types I would like to include in my game with the _Zomnics_ and _Zombardiers_, providing a blueprint of what my enemy types could be like.
+Taking into account what I learnt during my research, I want to make my game easy to play, so I plan to make the controls of my game very simplistic, to avoid the overcomplication present in the control scheme of _Hotline Miami_. _Junkenstein's Revenge_ also helped me gain inspiration for the enemy types I would like to include in my game with the _Zomnics_ and _Zombardiers_, providing a blueprint of what my enemy types could be like.
 
-I would also like to emulate the art styles I found in _Metal Gear_, _Metal Gear 2: Solid Snake_ & _Stardew Valley_. I feel like the pretty grass texture and overall cosy aesthetic of my environment would be a nice juxtaposition to the military-like enemies trying to destroy the player's home.
+I would also like to emulate the art styles I found in _Metal Gear_, _Metal Gear 2: Solid Snake_ and _Stardew Valley_. I feel like the pretty grass texture and overall cosy aesthetic of my environment would be a nice juxtaposition to the military-like enemies trying to destroy the player's home.
 
-Moving forward, something I'd like to implement as a stretch goal is character animation. I've imported character sprites before, but never character animations. I imported a small idle animation before in my last 3D game, which was a cooking sim called Smash and Sizzle, and I would like to learn how to import 2D character animations in Unity to further build my confidence, although this is not of high priority. This stretch goal can be found in my [checklist.](https://github.com/finnr-b/NeighbourhoodWatch/wiki/The-Conception-Process:-Flowcharts-&-Checklist#checklist)
+Moving forward, something I'd like to implement as a stretch goal is character animation. I've imported character sprites before, but never character animations. I imported a small idle animation before in my last 3D game, which was a cooking sim called _Smash and Sizzle_, and I would like to learn how to import 2D character animations in Unity to further build my confidence, although this is not of high priority. This stretch goal can be found in my [checklist.](https://github.com/finnr-b/NeighbourhoodWatch/wiki/The-Conception-Process:-Flowcharts-&-Checklist#checklist)
