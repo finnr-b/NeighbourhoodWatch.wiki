@@ -1,6 +1,8 @@
 # The Conception Process: Inspirations, Research, Age Rating & My USP:
 
-## Junkenstein's Revenge:
+## Gameplay
+
+### Junkenstein's Revenge:
 Lahti, E. (2016). There’s not much to Overwatch’s new horde mode, but it’s still fun, PC Gamer. Available at: https://www.pcgamer.com/junkensteins-revenge-guide/ (Accessed: September 2025).
 
 Tassi, P. (2016) Overwatch’s Junkenstein Halloween Brawl Points To A Potential PvE Future, Forbes. Available at: https://www.forbes.com/sites/insertcoin/2016/10/13/overwatchs-junkenstein-halloween-brawl-points-to-a-potential-pve-future/ (Accessed: September 2025). 
@@ -9,7 +11,7 @@ Tylden-Pattenson, R. (2017) Overwatch’s Halloween Terror Returns with Junkenst
 
 VIK7ORIO (2018) Junkenstein’s Revenge 2018 Gameplay [Overwatch], YouTube. Available at: https://www.youtube.com/watch?v=VG_IdSDi_fQ (Accessed: September 2025).
 
-## Hotline Miami:
+### Hotline Miami:
 Aidepogol2 (2014) Hotline Miami, Logopedia. Available at: https://logos.fandom.com/wiki/Hotline_Miami (Accessed: September 2025). 
 
 BockClock and rbf1138 (2012) What are the default keyboard controls?, GameFAQs. Available at: https://gamefaqs.gamespot.com/boards/676011-hotline-miami/64817390 (Accessed: September 2025).
@@ -18,8 +20,13 @@ Boyd, G. et al. (2015) The 100 best games ever, GamesRadar+ (via the Wayback Mac
 
 Reeves, B. (2012) Hotline Miami Review, Game Informer. Available at: https://gameinformer.com/games/hotline_miami/b/pc/archive/2012/11/05/hotline-miami-review.aspx (Accessed: September 2025).
 
-## Metal Gear, Metal Gear 2: Solid Snake and Stardew Valley:
+### Metal Gear and Metal Gear 2: Solid Snake:
 Deathbringer and Keenfan1990 (no date) Enemies, The Spriters Resource. Available at: https://www.spriters-resource.com/msx2/metalgear/asset/22528/ (Accessed: September 2025).
+
+Patterson, S. (2009) The sneaky history of stealth games, GamesRadar+. Available at: https://www.gamesradar.com/the-sneaky-history-of-stealth-games/ (Accessed: September 2025). 
+
+### Stardew Valley:
+BAFTA (2017) Missed the Games Awards? Watch the whole show! | BAFTA Games 2017 (Timestamp: 1:33:00-1:33:15), YouTube. Available at: https://youtu.be/YnsWnlY2GJI?si=SpvkJ3Idb1R-RYPt&t=5580 (Accessed: September 2025). 
 
 MochiBubs (2021) What’s wrong with the grass?, Stardew Valley Forums. Available at: https://forums.stardewvalley.net/threads/whats-wrong-with-the-grass.6668/ (Accessed: September 2025).
 
