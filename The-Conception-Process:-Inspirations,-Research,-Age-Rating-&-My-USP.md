@@ -62,7 +62,7 @@ _Figure 4: Metal Gear Enemy Sprite Design (Deathbringer and Keenfan1990)_
 These enemy sprites are something I'd like to emulate in my game. I plan to do this by finding similar-looking assets in either the Unity Asset Store, Fab or itch.io.
 
 ### Stardew Valley
-Stardew Valley is a 2D top-down farming life simulation game developed by ConcernedApe and was originally released in 2016 on PC before receiving further releases on PlayStation and Xbox. In Stardew, you play as a character whose deceased grandfather has left you a farm in his will. You rebuild and build up the farm and seek to establish connections with people in the nearby village.
+_Stardew Valley_ is a 2D top-down farming life simulation game developed by ConcernedApe and was originally released in 2016 on PC before receiving further releases on PlayStation and Xbox. In Stardew, you play as a character whose deceased grandfather has left you a farm in his will. You rebuild and build up the farm and seek to establish connections with people in the nearby village.
 
 Stardew Valley received critical acclaim when released, being nominated for Best Game at the 2017 BAFTA Game Awards [(BAFTA, 1:33:00-1:33:15, 2017)](https://youtu.be/YnsWnlY2GJI?si=T-_TLZvjA3XWiw3P&t=5580)
 
