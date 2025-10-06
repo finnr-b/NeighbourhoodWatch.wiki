@@ -1,6 +1,6 @@
 # The Conception Process: Inspirations, Research, Age Rating & My USP:
 
-## Gameplay
+## Gameplay:
 
 ### Junkenstein's Revenge:
 Lahti, E. (2016). There’s not much to Overwatch’s new horde mode, but it’s still fun, PC Gamer. Available at: https://www.pcgamer.com/junkensteins-revenge-guide/ (Accessed: September 2025).
@@ -19,6 +19,8 @@ BockClock and rbf1138 (2012) What are the default keyboard controls?, GameFAQs. 
 Boyd, G. et al. (2015) The 100 best games ever, GamesRadar+ (via the Wayback Machine). Available at: https://web.archive.org/web/20150319223433/http://www.gamesradar.com/best-games-ever/ (Accessed: September 2025).
 
 Reeves, B. (2012) Hotline Miami Review, Game Informer. Available at: https://gameinformer.com/games/hotline_miami/b/pc/archive/2012/11/05/hotline-miami-review.aspx (Accessed: September 2025).
+
+## Art Style:
 
 ### Metal Gear and Metal Gear 2: Solid Snake:
 Deathbringer and Keenfan1990 (no date) Enemies, The Spriters Resource. Available at: https://www.spriters-resource.com/msx2/metalgear/asset/22528/ (Accessed: September 2025).
